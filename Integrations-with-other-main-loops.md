@@ -27,3 +27,43 @@ There is an example located at https://github.com/luvit/luv/blob/master/examples
 ## Using cqueues libraries
 
 There is an example located at https://github.com/tarantool/tarantool/pull/1204#issue-121925693
+
+
+# [luasocket](http://w3.impa.br/~diego/software/luasocket/home.html)'s [`socket.select`](http://w3.impa.br/~diego/software/luasocket/socket.html#select)
+
+If your main loop is simply a call to `socket.select`, you can use add a `cqueue` object like so:
+
+```lua
+local cqueues = require "cqueues"
+local cq = cqueues.new()
+local socket = require "socket"
+
+-- Example cqueues thread
+cq:wrap(function()
+    for i=1, 10 do
+        print("SLEEP", i)
+        cqueues.sleep(1)
+    end
+end)
+
+while true do
+	local readset, writeset, timeout = {}, {} -- will already exist in your application
+    local fake_socket
+    if not cq:empty() then
+        fake_socket = {getfd = function() return cq:pollfd() end}
+        local events = cq:events()
+        if events:match"r" then
+            table.insert(readset, fake_socket)
+        end
+        if events:match"w" then
+            table.insert(writeset, fake_socket)
+        end
+        timeout = math.min(cq:timeout() or math.huge, timeout or math.huge)
+    end
+    local read_ready, write_ready, err = socket.select(readset, writeset, timeout)
+    if err == "timeout" or (read_ready and fake_socket and (read_ready[fake_socket] or write_ready[fake_socket])) then
+        assert(cq:step(0))
+    end
+	-- here will be your application's existing socket handling
+end
+```
