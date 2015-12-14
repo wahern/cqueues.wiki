@@ -29,6 +29,13 @@ There is an example located at https://github.com/luvit/luv/blob/master/examples
 There is an example located at https://github.com/tarantool/tarantool/pull/1204#issue-121925693
 
 
+# nginx's [lua-nginx-module](https://github.com/openresty/lua-nginx-module) ([openresty](http://openresty.org/))
+
+## Using cqueues libraries
+
+Waiting on https://github.com/openresty/lua-nginx-module/pull/450 to be merged.
+
+
 # [luasocket](http://w3.impa.br/~diego/software/luasocket/home.html)'s [`socket.select`](http://w3.impa.br/~diego/software/luasocket/socket.html#select)
 
 If your main loop is simply a call to `socket.select`, you can use add a `cqueue` object like so:
