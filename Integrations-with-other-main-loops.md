@@ -1,42 +1,44 @@
-# [Prosody](https://prosody.im)
+## [Prosody](https://prosody.im)
 
-## Using cqueues libraries
+### Using cqueues libraries
 
 Prosody trunk has a module [`net.cqueues`](https://hg.prosody.im/trunk/file/tip/net/cqueues.lua) that implements a `cq` object you can attach threads to.
 
 
-## Using cqueues as your main loop
+### Using cqueues as your main loop
 
 There are a few `net.server_cqueues` implementations around; none have been merged into prosody itself yet.
 
 
-# [luv](https://github.com/luvit/luv) (and hence [luvit](https://luvit.io/))
+## [luv](https://github.com/luvit/luv) (and hence [luvit](https://luvit.io/))
 
-## Using cqueues libraries
+### Using cqueues libraries
 
 There is an example located at https://github.com/luvit/luv/blob/master/examples/cqueues-slave.lua
 
 
-## Using cqueues as your main loop
+### Using cqueues as your main loop
 
 There is an example located at https://github.com/luvit/luv/blob/master/examples/cqueues-main.lua
 
 
-# [Tarantool](http://www.tarantool.org/)
+## [Tarantool](http://www.tarantool.org/)
 
-## Using cqueues libraries
+### Using cqueues libraries
 
 There is an example located at https://github.com/tarantool/tarantool/pull/1204#issue-121925693
 
 
-# nginx's [lua-nginx-module](https://github.com/openresty/lua-nginx-module) ([openresty](http://openresty.org/))
+## nginx's [lua-nginx-module](https://github.com/openresty/lua-nginx-module) ([openresty](http://openresty.org/))
 
-## Using cqueues libraries
+### Using cqueues libraries
 
 Waiting on https://github.com/openresty/lua-nginx-module/pull/450 to be merged.
 
 
-# [luasocket](http://w3.impa.br/~diego/software/luasocket/home.html)'s [`socket.select`](http://w3.impa.br/~diego/software/luasocket/socket.html#select)
+## [luasocket](http://w3.impa.br/~diego/software/luasocket/home.html)'s [`socket.select`](http://w3.impa.br/~diego/software/luasocket/socket.html#select)
+
+### Using cqueues libraries
 
 If your main loop is simply a call to `socket.select`, you can use add a `cqueue` object like so:
 
