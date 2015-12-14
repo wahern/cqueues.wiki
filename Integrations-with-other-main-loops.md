@@ -82,3 +82,10 @@ end
 ### Using cqueues as your main loop
 
 Experimental module at https://gist.github.com/daurnimator/7032fbe5a10a18f47dc5
+
+
+## [lgi](https://github.com/pavouk/lgi) (GLib)
+
+### Using cqueues libraries
+
+Blocked on https://github.com/pavouk/lgi/issues/111
