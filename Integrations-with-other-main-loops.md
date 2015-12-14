@@ -20,3 +20,10 @@ There is an example located at https://github.com/luvit/luv/blob/master/examples
 ## Using cqueues as your main loop
 
 There is an example located at https://github.com/luvit/luv/blob/master/examples/cqueues-main.lua
+
+
+# Tarantool
+
+## Using cqueues libraries
+
+There is an example located at https://github.com/tarantool/tarantool/pull/1204#issue-121925693
