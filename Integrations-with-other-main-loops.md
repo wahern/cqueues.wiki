@@ -22,7 +22,7 @@ There is an example located at https://github.com/luvit/luv/blob/master/examples
 There is an example located at https://github.com/luvit/luv/blob/master/examples/cqueues-main.lua
 
 
-# Tarantool
+# [Tarantool](http://www.tarantool.org/)
 
 ## Using cqueues libraries
 
