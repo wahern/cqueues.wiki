@@ -76,3 +76,9 @@ while true do
 	-- here will be your application's existing socket handling
 end
 ```
+
+## [LÖVE](https://love2d.org)
+
+### Using cqueues as your main loop
+
+Experimental module at https://gist.github.com/daurnimator/7032fbe5a10a18f47dc5
