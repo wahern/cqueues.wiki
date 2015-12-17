@@ -89,3 +89,11 @@ Experimental module at https://gist.github.com/daurnimator/7032fbe5a10a18f47dc5
 ### Using cqueues libraries
 
 Blocked on https://github.com/pavouk/lgi/issues/111
+
+
+## [turbo](https://turbolua.org)
+
+### Using cqueues libraries
+
+Example at https://gist.github.com/daurnimator/3842dfdfd3684d297509
+
