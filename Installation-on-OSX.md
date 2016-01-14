@@ -1,4 +1,4 @@
-# via Brew
+# via [Brew](http://brew.sh/)
 
 ```
 brew update
