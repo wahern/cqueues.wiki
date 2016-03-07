@@ -29,6 +29,13 @@ There is an example located at https://github.com/luvit/luv/blob/master/examples
 There is an example located at https://github.com/tarantool/tarantool/pull/1204#issue-121925693
 
 
+## [lua-ev](https://github.com/brimworks/lua-ev)
+
+### Using cqueues libraries
+
+There is an example located at https://gist.github.com/daurnimator/6874fe358591909e1aa4
+
+
 ## nginx's [lua-nginx-module](https://github.com/openresty/lua-nginx-module) ([openresty](http://openresty.org/))
 
 ### Using cqueues libraries
