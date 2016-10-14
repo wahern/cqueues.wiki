@@ -4,5 +4,5 @@
 brew update
 brew install lua # Install lua and luarocks
 brew install openssl
-luarocks install cqueues CC=cc LDFLAGS=-L/usr/local/opt/openssl/lib CFLAGS=-I/usr/local/opt/openssl/include
+luarocks install cqueues CRYPTO_DIR=/usr/local/opt/openssl/ OPENSSL_DIR=/usr/local/opt/openssl
 ```
