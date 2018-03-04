@@ -14,7 +14,7 @@ There are a few `net.server_cqueues` implementations around; none have been merg
 
 ### Using cqueues libraries
 
-There is an example located at https://github.com/luvit/luv/blob/master/examples/cqueues-slave.lua
+There is an example located at https://gist.github.com/daurnimator/f1c7965b47a5658b88300403645541aa
 
 
 ### Using cqueues as your main loop
